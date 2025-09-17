@@ -1,0 +1,7 @@
+mylist2 = [25, 25, 25, 25]
+
+listsum = sum(mylist2)
+
+print(listsum)
+
+
